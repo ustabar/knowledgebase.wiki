@@ -3,3 +3,15 @@
 * [Application Pool Recycles from IIS 7 Setting Changes](https://weblogs.asp.net/owscott/application-pool-recycles-from-iis-7-setting-changes)
 
 * [HTTP Status Codes](https://www.restapitutorial.com/httpstatuscodes.html)
+
+* [HTTPErr Status Codes](https://support.microsoft.com/en-us/help/820729/error-logging-in-http-apis)
+
+* [HTTP Sub Status Codes](https://support.microsoft.com/en-us/help/943891/the-http-status-code-in-iis-7-0-iis-7-5-and-iis-8-0)
+
+* [Hypertext Transfer Protocol](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)
+
+* [BuggyBits](https://support.microsoft.com/en-us/help/943891/the-http-status-code-in-iis-7-0-iis-7-5-and-iis-8-0)
+
+* [Benjamin Perkins - IIS Notes](https://github.com/benperk/benperk.github.io)
+
+* [Benjamin Perkins - IIS Labs](https://benperk.github.io/msdn/)
