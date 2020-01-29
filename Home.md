@@ -17,3 +17,11 @@
 * [Installing Web Deploy WebDeployHandler](https://github.com/ObjectivityLtd/PSCI/wiki/Installing-Web-Deploy---WebDeployHandler)
 
 * [Configure the Web Deployment Handler](https://docs.microsoft.com/en-us/iis/publish/using-web-deploy/configure-the-web-deployment-handler)
+
+* [Automating Deployment with Microsoft Web Deploy](https://weblogs.asp.net/scottgu/automating-deployment-with-microsoft-web-deploy)
+
+* [TroyHunt - WebDeploy](https://www.troyhunt.com/you-deploying-it-wrong-teamcity_24/)
+
+* [50 Practical IIS Videos (by Scott Forsyth)](https://www.youtube.com/playlist?list=PLG2EHzEbhy087YTxXULOGtx6VLMQriVVi)
+
+* [BOOK : Professional Microsoft IIS 8](http://ter40.free.fr/ebooktmp/Professional%20Microsoft%20IIS%208.pdf)
