@@ -32,4 +32,4 @@
 
 * [Cenk Iscan Blog](https://docs.microsoft.com/en-us/archive/blogs/cenkiscan/log-parser-rnek-komutlar)
 
-* [Use PowerShell to Find Certificates that are About to Expire](Use PowerShell to Find Certificates that are About to Expire)
+* [Use PowerShell to Find Certificates that are About to Expire](https://devblogs.microsoft.com/scripting/use-powershell-to-find-certificates-that-are-about-to-expire/)
