@@ -15,3 +15,7 @@
 * [Benjamin Perkins - IIS Notes](https://github.com/benperk/benperk.github.io)
 
 * [Benjamin Perkins - IIS Labs](https://benperk.github.io/msdn/)
+
+* [Installing Web Deploy WebDeployHandler](https://github.com/ObjectivityLtd/PSCI/wiki/Installing-Web-Deploy---WebDeployHandler)
+
+* [Configure the Web Deployment Handler](https://docs.microsoft.com/en-us/iis/publish/using-web-deploy/configure-the-web-deployment-handler)
