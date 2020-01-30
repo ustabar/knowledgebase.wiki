@@ -39,3 +39,7 @@
 * [How to install docker on Windows Server](https://docs.docker.com/ee/docker-ee/windows/docker-ee/)
 
 * [How to enable fusion log](https://port135.com/2018/05/17/how-to-enable-assembly-binding-logging-debugging-net-applications/)
+
+* [Log Parser Samples](https://mlichtenberg.wordpress.com/2011/02/03/log-parser-rocks-more-than-50-examples/)
+
+* [How to tune machine.config for thread usage](https://www.infoworld.com/article/3038429/how-to-tune-machine-config-settings-for-improved-performance.html)
