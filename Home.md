@@ -38,3 +38,4 @@
 
 * [How to install docker on Windows Server](https://docs.docker.com/ee/docker-ee/windows/docker-ee/)
 
+* [How to enable fusion log](https://port135.com/2018/05/17/how-to-enable-assembly-binding-logging-debugging-net-applications/)
