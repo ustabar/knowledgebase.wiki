@@ -47,3 +47,5 @@
 * [How to tune machine.config for thread usage](https://www.infoworld.com/article/3038429/how-to-tune-machine-config-settings-for-improved-performance.html)
 
 * [How to automate IIS hardening with powershell](https://calcomsoftware.com/automating-iis-hardening-with-powershell/)
+
+* [Automating IIS Feature Installation with Powershell](https://weblog.west-wind.com/posts/2017/may/25/automating-iis-feature-installation-with-powershell)
