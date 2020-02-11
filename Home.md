@@ -10,7 +10,7 @@
 
 * [Hypertext Transfer Protocol](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)
 
-* [BuggyBits - ASP.NET Troubleshooting Labs Fron Tess](https://support.microsoft.com/en-us/help/943891/the-http-status-code-in-iis-7-0-iis-7-5-and-iis-8-0)
+* [BuggyBits - ASP.NET Troubleshooting Labs From Tess](https://support.microsoft.com/en-us/help/943891/the-http-status-code-in-iis-7-0-iis-7-5-and-iis-8-0)
 
 * [Benjamin Perkins - IIS Notes](https://github.com/benperk/benperk.github.io)
 
