@@ -49,3 +49,7 @@
 * [How to automate IIS hardening with powershell](https://calcomsoftware.com/automating-iis-hardening-with-powershell/)
 
 * [Automating IIS Feature Installation with Powershell](https://weblog.west-wind.com/posts/2017/may/25/automating-iis-feature-installation-with-powershell)
+
+* [PowerShell and IIS: 20 practical examples](https://octopus.com/blog/iis-powershell)
+
+* [Tightening HTTPS security on IIS and disabling insecure protocols and ciphers](https://gist.github.com/jbratu/6262684939e15e638892973f5f8eed78)
