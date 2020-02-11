@@ -45,3 +45,5 @@
 * [Log Parser Samples](https://mlichtenberg.wordpress.com/2011/02/03/log-parser-rocks-more-than-50-examples/)
 
 * [How to tune machine.config for thread usage](https://www.infoworld.com/article/3038429/how-to-tune-machine-config-settings-for-improved-performance.html)
+
+* [How to automate IIS hardening with powershell](https://calcomsoftware.com/automating-iis-hardening-with-powershell/)
