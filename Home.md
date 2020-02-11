@@ -14,7 +14,7 @@
 
 * [Benjamin Perkins - IIS Notes](https://github.com/benperk/benperk.github.io)
 
-* [Benjamin Perkins - IIS Labs](https://benperk.github.io/msdn/),
+* [Benjamin Perkins - IIS Labs](https://benperk.github.io/msdn/)
 
 * [IIS Debugging Labs – Information and setup instructions](https://benperk.github.io/msdn/2016/2016-IISLAB-iis-debugging-labs-information-and-setup-instructions.html)
 
