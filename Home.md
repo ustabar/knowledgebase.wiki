@@ -16,8 +16,6 @@
 
 * [Benjamin Perkins - IIS Labs](https://www.thebestcsharpprogrammerintheworld.com/2020/07/09/iis-debugging-labs-information-and-setup-instructions/)
 
-* [IIS Debugging Labs – Information and setup instructions](https://benperk.github.io/msdn/2016/2016-IISLAB-iis-debugging-labs-information-and-setup-instructions.html)
-
 * [Installing Web Deploy WebDeployHandler](https://github.com/ObjectivityLtd/PSCI/wiki/Installing-Web-Deploy---WebDeployHandler)
 
 * [Configure the Web Deployment Handler](https://docs.microsoft.com/en-us/iis/publish/using-web-deploy/configure-the-web-deployment-handler)
