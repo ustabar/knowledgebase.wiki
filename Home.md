@@ -34,8 +34,6 @@
 
 * [Use PowerShell to Find Certificates that are About to Expire](https://devblogs.microsoft.com/scripting/use-powershell-to-find-certificates-that-are-about-to-expire/)
 
-* [Collect IIS crash dump with DebugDiag](http://webdebug.net/2012/12/collect-iis-crash-dump-with-debugdiag/)
-
 * [How to install docker on Windows Server](https://docs.docker.com/ee/docker-ee/windows/docker-ee/)
 
 * [How to enable fusion log](https://port135.com/2018/05/17/how-to-enable-assembly-binding-logging-debugging-net-applications/)
