@@ -12,7 +12,7 @@
 
 * [BuggyBits - ASP.NET Troubleshooting Labs From Tess](https://github.com/TessFerrandez/BuggyBits)
 
-* [Benjamin Perkins - IIS Notes](https://github.com/benperk/benperk.github.io)
+* [Benjamin Perkins - Repository](https://github.com/benperk?tab=repositories)
 
 * [Benjamin Perkins - IIS Labs](https://www.thebestcsharpprogrammerintheworld.com/2020/07/09/iis-debugging-labs-information-and-setup-instructions/)
 
