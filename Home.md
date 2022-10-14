@@ -32,6 +32,8 @@
 
 * [Cenk Iscan's (IIS Guru) Blog](https://docs.microsoft.com/en-us/archive/blogs/cenkiscan/log-parser-rnek-komutlar)
 
+* [IIS Best Practices](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/iis-best-practices/ba-p/1241577)
+
 * [Use PowerShell to Find Certificates that are About to Expire](https://devblogs.microsoft.com/scripting/use-powershell-to-find-certificates-that-are-about-to-expire/)
 
 * [How to install docker on Windows Server](https://docs.docker.com/ee/docker-ee/windows/docker-ee/)
